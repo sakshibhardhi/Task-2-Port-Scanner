@@ -1,0 +1,9 @@
+# Authorized Local Port & Service Inspector
+# This project uses only the Python Standard Library (Python 3.8+ recommended):
+# - socket
+# - argparse
+# - concurrent.futures
+# - sys
+# - unittest (for automated testing)
+#
+# No external third-party packages or paid libraries are required.
